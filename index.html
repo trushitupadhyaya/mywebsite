@@ -3,7 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <base href="https://charusat.ac.in/cspit/trushitupadhyaya/" />
+    <script>
+      // Only force the production base path when actually served from the
+      // charusat.ac.in domain, so local previews (e.g. VS Code Live Server,
+      // file://, localhost) resolve assets relative to their own location.
+      if (window.location.hostname.indexOf("charusat.ac.in") !== -1) {
+        document.write(
+          '<base href="https://charusat.ac.in/cspit/trushitupadhyaya/" />'
+        );
+      }
+    </script>
     <link rel="website icon" href="assets/img/TRUSHIT.webp" type="png" />
     <title>Trushit Upadhyaya</title>
     <meta content="" name="description" />
@@ -173,7 +182,15 @@
         />
 
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-          <!-- <h2>Trushit Upadhyaya</h2> -->
+          <div class="hero-info">
+            <h2>Dr. Trushit Upadhyaya</h2>
+            <p>
+              <i class="bi bi-envelope"></i>
+              <a href="mailto:trushitupadhyaya.ec@charusat.ac.in"
+                >trushitupadhyaya.ec@charusat.ac.in</a
+              >
+            </p>
+          </div>
         </div>
       </section>
 
@@ -685,9 +702,10 @@
             November 2017.
           </li>
           <li class="journal-item">
-            <strong>Award for the Best Engineering College Teacher In Gujarat
-            State 2026</strong>, Indian Society for Technical Education,
-            November 2026.
+            <strong
+              >Award for the Best Engineering College Teacher In Gujarat State
+              2026</strong
+            >, Indian Society for Technical Education, November 2026.
           </li>
         </ul>
       </section>
