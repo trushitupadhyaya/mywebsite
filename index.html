@@ -3,7 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <base href="https://charusat.ac.in/cspit/trushitupadhyaya/" />
+    <script>
+      // Only force the production base path when actually served from the
+      // charusat.ac.in domain, so local previews (e.g. VS Code Live Server,
+      // file://, localhost) resolve assets relative to their own location.
+      if (window.location.hostname.indexOf("charusat.ac.in") !== -1) {
+        document.write(
+          '<base href="https://charusat.ac.in/cspit/trushitupadhyaya/" />',
+        );
+      }
+    </script>
     <link rel="website icon" href="assets/img/TRUSHIT.webp" type="png" />
     <title>Trushit Upadhyaya</title>
     <meta content="" name="description" />
@@ -106,7 +115,7 @@
             <a href="#Editor/Guest Editor">Journal Editor/Guest Editor</a>
           </li>
           <li><a href="#Journal Reviewer(Selected)">Journal Reviewer</a></li>
-          <li><a href="#PatentsFiled">Product Patents Granted</a></li>
+          <li><a href="#PatentsFiled">Product Patents Granted / Filed</a></li>
           <li><a href="#Publications">Journal Publications</a></li>
           <li>
             <a href="#Conference Publications">Conference Publications</a>
@@ -173,7 +182,15 @@
         />
 
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-          <!-- <h2>Trushit Upadhyaya</h2> -->
+          <div class="hero-info">
+            <h2>Dr. Trushit Upadhyaya</h2>
+            <p>
+              <i class="bi bi-envelope"></i>
+              <a href="mailto:trushitupadhyaya.ec@charusat.ac.in"
+                >trushitupadhyaya.ec@charusat.ac.in</a
+              >
+            </p>
+          </div>
         </div>
       </section>
 
@@ -657,7 +674,7 @@
               India
             </p>
             <p><strong>Role:</strong> Principal Investigator</p>
-            <p><strong>Status:</strong> Ongoing</p>
+            <p><strong>Status:</strong> Completed</p>
             <p><strong>Resource Mobilization:</strong> Rs. 3,00,000</p>
             <p>
               <strong>Brief Project Description:</strong> This multidisciplinary
@@ -683,6 +700,12 @@
             Department of Science and Technology (DST), Government of India, for
             a visit to Nanyang Technological University (NTU), Singapore,
             November 2017.
+          </li>
+          <li class="journal-item">
+            <strong
+              >Award for the Best Engineering College Teacher In Gujarat State
+              2026</strong
+            >, Indian Society for Technical Education, November 2026.
           </li>
         </ul>
       </section>
@@ -854,7 +877,7 @@
         </section>
 
         <section id="PatentsFiled" class="journal-container">
-          <h2 class="journal-title">Product Patents Granted</h2>
+          <h2 class="journal-title">Product Patents Granted / Filed</h2>
           <ul class="journal-list">
             <li class="journal-item">
               <strong class="journal-highlight"
@@ -869,6 +892,25 @@
               >, May 2022, Application Number: 202221029949, Date of Grant:
               25/06/2026, Patent Number: 593403
             </li>
+            <li class="journal-item">
+              <strong class="journal-highlight">AI Enabled Smartbin</strong>,
+              Patent Application No.: 202621051127 A (Filed)
+            </li>
+            <li class="journal-item">
+              <strong class="journal-highlight"
+                >Modular AR Drone Pilot Assistance System</strong
+              >, Patent Application No.: 202621082775 A (Filed)
+            </li>
+            <li class="journal-item">
+              <strong class="journal-highlight"
+                >Integrated Women Safety System</strong
+              >, Patent Application No.: 202621096200 (Filed)
+            </li>
+            <li class="journal-item">
+              <strong class="journal-highlight"
+                >AI-Assisted IoT Blockchain Water Quality Monitoring</strong
+              >, Patent Application No.: 202621097832 (Filed)
+            </li>
           </ul>
         </section>
 
@@ -876,141 +918,147 @@
           <h2 class="journal-title">Journal Publications</h2>
           <ul class="journal-list">
             <li class="journal-item">
-              1. Pandya, K., Patel, T., Pandya, A., Upadhyaya, T., Chi, Y.J. and
+              1. Thanki, P., Upadhyaya, T., Kaur, K.P., Pandya, K., Patel, U.
+              and Vincent, S., 2026. Machine learning-based optimization of
+              compact wideband terahertz MIMO antenna for next-generation
+              communication systems. Scientific Reports, 16(1), p.39916.
+            </li>
+            <li class="journal-item">
+              2. Pandya, K., Patel, T., Pandya, A., Upadhyaya, T., Chi, Y.J. and
               Vincent, S., 2026. Gaussian Process Regression-assisted design and
               validation of a conformal UWB quad-port MIMO antenna for IoT
               applications. AEU-International Journal of Electronics and
               Communications, p.156488. (Impact Factor: 3.1)
             </li>
             <li class="journal-item">
-              2. Patel, U., Sorathiya, V., Upadhyaya, T., Pandya, K. and Dabhi,
+              3. Patel, U., Sorathiya, V., Upadhyaya, T., Pandya, K. and Dabhi,
               V.M., 2026. Ultra-wideband antenna design with improved
               characteristics for WiMAX applications. Next Materials, 12,
               p.102531. (Impact Factor: 4.7)
             </li>
             <li class="journal-item">
-              3. Patel, A., Upadhyaya, T., Pandey, R., Patel, U., Chi, Y.J.,
+              4. Patel, A., Upadhyaya, T., Pandey, R., Patel, U., Chi, Y.J.,
               Kumar, O.P. and Swati, M.V., 2026. A compact quad-port dielectric
               resonator MIMO antenna with intrinsic isolation for sub-6 GHz 5G
               network. Scientific Reports. (Impact Factor: 4.9)
             </li>
             <li class="journal-item">
-              4. Pandya, K., Patel, T., Pandya, A., Upadhyaya, T., Patel, U. and
+              5. Pandya, K., Patel, T., Pandya, A., Upadhyaya, T., Patel, U. and
               Kumar, O.P., 2025. Neural network-assisted quad-port UWB MIMO
               antenna with enhanced isolation for WLAN and sub-6 GHz wireless
               applications. AEU-International Journal of Electronics and
               Communications, p.156184. (Impact Factor: 3.1)
             </li>
             <li class="journal-item">
-              5. Upadhyaya, C., Patel, H., Patel, I. and Upadhyaya, T., 2025.
+              6. Upadhyaya, C., Patel, H., Patel, I. and Upadhyaya, T., 2025.
               Development and Evaluation of a Bioactive Halophilic Bacterial
               Exopolysaccharide-Based Coating Material to Extend Shelf Life and
               Mitigate Citrus Canker Disease in Citrus limon L. Coatings, 15(9),
               p.1068. (Impact Factor: 3.4)
             </li>
             <li class="journal-item">
-              6. Upadhyaya, T., Pabari, J., Patel, A., Patel, U., Pandya, K.,
+              7. Upadhyaya, T., Pabari, J., Patel, A., Patel, U., Pandya, K.,
               Thanki, P. and Kumar, O.P., 2025. On-board Electrically Small
               Diplexer for Future Radio Science Planetary RF Subsystem
               Applications. Results in Engineering, p.105211. (Impact Factor:
               6.0)
             </li>
             <li class="journal-item">
-              7. Patel, A., Upadhyaya, T., Girjashankar, P.R., Swati, M.V. and
+              8. Patel, A., Upadhyaya, T., Girjashankar, P.R., Swati, M.V. and
               Kumar, O.P., 2025. Enhanced isolation in aperture fed dielectric
               resonator MIMO antennas for 5G Sub 6 GHz applications. Scientific
               Reports, 15(1), p.10653. (Impact Factor: 3.9)
             </li>
             <li class="journal-item">
-              8. Patel, T., Patel, U., Upadhyaya, T. and Shah, V., 2025.
+              9. Patel, T., Patel, U., Upadhyaya, T. and Shah, V., 2025.
               Leveraging cultural algorithms for FOPID controllers with
               objective function analysis. International Journal of Dynamics and
               Control, 13(2), p.58. (Impact Factor: 2.2)
             </li>
             <li class="journal-item">
-              9. Upadhyaya, C., Patel, H., Patel, I. and Upadhyaya, T., 2025.
+              10. Upadhyaya, C., Patel, H., Patel, I. and Upadhyaya, T., 2025.
               Extremophilic Exopolysaccharides: Bioprocess and Novel
               Applications in 21st Century. Fermentation, 11(1), p.16. (Impact
               Factor: 3.3)
             </li>
             <li class="journal-item">
-              10. Thanki, P., Upadhyaya, T., Patel, U., Aliqab, K., Alsharari,
+              11. Thanki, P., Upadhyaya, T., Patel, U., Aliqab, K., Alsharari,
               M., Althuwayb, A.A., Armghan, A. and Sorathiya, V., 2025. Dual
               band four port MIMO antenna with dual circular polarization for
               Wi-Fi/WiMAX applications. Alexandria Engineering Journal, 112,
               pp.1-16. (Impact Factor: 6.2)
             </li>
             <li class="journal-item">
-              11. Thanki, P., Upadhyaya, T., Patel, U., Sorathiya, V. and
+              12. Thanki, P., Upadhyaya, T., Patel, U., Sorathiya, V. and
               Khishe, M., 2024. Planar compact four port MIMO antenna for Ultra
               Wideband applications. PloS one, 19(12), p.e0314193. (Impact
               Factor: 2.9)
             </li>
             <li class="journal-item">
-              12. Kaur, K.P., Upadhyaya, T., Patel, U., Sorathiya, V., Alwabli,
+              13. Kaur, K.P., Upadhyaya, T., Patel, U., Sorathiya, V., Alwabli,
               A. and Jaffar, A.Y., 2024. Ultra-thin, polarization-insensitive,
               and conformal metamaterial-based sensor with high Q-factor.
               Applied Physics A, 130(12), p.930. (Impact Factor: 2.5)
             </li>
             <li class="journal-item">
-              13. Pandya, K., Upadhyaya, T., Sorathiya, V., Patel, U., Pandya,
+              14. Pandya, K., Upadhyaya, T., Sorathiya, V., Patel, U., Pandya,
               A. and Al-Zahrani, F.A., 2024. Highly isolated electrically
               compact UWB MIMO antenna for wireless communications applications.
               Results in Engineering, 24, p.103082. (Impact Factor: 6.0)
             </li>
             <li class="journal-item">
-              14. Patel, U., Upadhyaya, T., Sorathiya, V., Pandya, K., Alwabli,
+              15. Patel, U., Upadhyaya, T., Sorathiya, V., Pandya, K., Alwabli,
               A., Dave, K., Soliman, N.F. and El-Shafai, W., 2024. Split ring
               resonator geometry inspired crossed flower-shaped fractal antenna
               for satellite and 5G communication applications. Results in
               Engineering, 22, p.102110. (Impact Factor: 5.0)
             </li>
             <li class="journal-item">
-              15. Pandya, K., Upadhyaya, T., Patel, U., Sorathiya, V., Pandya,
+              16. Pandya, K., Upadhyaya, T., Patel, U., Sorathiya, V., Pandya,
               A., Al-Gburi, A.J.A. and Ismail, M.M., 2024. Performance Analysis
               of Quad-Port UWB MIMO Antenna System for Sub-6 GHz 5G, WLAN and
               XBand Communications. Results in Engineering, p.102318. (Impact
               Factor: 5.0)
             </li>
             <li class="journal-item">
-              16. Upadhyaya, C., Patel, H., Patel, I., Ahir, P. and Upadhyaya,
+              17. Upadhyaya, C., Patel, H., Patel, I., Ahir, P. and Upadhyaya,
               T., 2024. Development of Biological Coating from Novel Halophilic
               Exopolysaccharide Exerting Shelf Life-Prolonging and Biocontrol
               Actions for Post-Harvest Applications. Molecules, 29(3), p.695.
               (Impact Factor: 4.6)
             </li>
             <li class="journal-item">
-              17. Upadhyaya, T. and Singh, H.S., 2024. Editorial for Advanced
+              18. Upadhyaya, T. and Singh, H.S., 2024. Editorial for Advanced
               Antennas for Wireless Communication Systems. Micromachines, 15(1),
               p.115. (Impact Factor: 3.4)
             </li>
             <li class="journal-item">
-              18. Trushit Upadhyaya, Sorathiya, V., Al-Shathri, S., El-Shafai,
+              19. Trushit Upadhyaya, Sorathiya, V., Al-Shathri, S., El-Shafai,
               W., Patel, U., Pandya, K.V. and Armghan, A., 2023. Quad-port MIMO
               antenna with high isolation characteristics for sub 6-GHz 5GNR
               communication. Scientific Reports, 13(1), p.19088. (Impact Factor:
               4.6)
             </li>
             <li class="journal-item">
-              19. Patel, U. and Upadhyaya, T., 2022. Four-Port Dual-Band
+              20. Patel, U. and Upadhyaya, T., 2022. Four-Port Dual-Band
               Multiple-Input Multiple-Output Dielectric Resonator Antenna for
               Sub-6 GHz 5G Communication Applications. Micromachines, 13(11),
               p.2022. (Impact Factor: 3.4)
             </li>
             <li class="journal-item">
-              20. Rajat Pandey, Trushit Upadhyaya, Arpan Desai, Oct. 2022.
+              21. Rajat Pandey, Trushit Upadhyaya, Arpan Desai, Oct. 2022.
               Multiband hybrid MIMO DRA for Sub‐6 GHz 5G and WiFi‐6
               applications. International Journal of RF and Microwave
               Computer‐Aided Engineering, Wiley, p.e23479. (Impact Factor: 1.98)
             </li>
             <li class="journal-item">
-              21. Trushit Upadhyaya et al., 2022. Aperture-fed quad-port
+              22. Trushit Upadhyaya et al., 2022. Aperture-fed quad-port
               dual-band dielectric resonator MIMO antenna for sub-6 GHz 5G and
               WLAN application. International Journal of Antenna and
               Propagation, August 2022. (Impact Factor: 1.244)
             </li>
             <li class="journal-item">
-              22. Patel, U., Upadhyaya, T., Desai, A., Pandey, R. and Pandya,
+              23. Patel, U., Upadhyaya, T., Desai, A., Pandey, R. and Pandya,
               K., 2022. Dual‐band compact split‐ring resonator‐shaped fractal
               antenna with defected ground plane for sub‐6‐GHz 5G and global
               system for mobile communication applications. International
@@ -1018,14 +1066,14 @@
               2.1)
             </li>
             <li class="journal-item">
-              23. Upadhyaya, C., Upadhyaya, T., Patel, I., March 2022. Exposure
+              24. Upadhyaya, C., Upadhyaya, T., Patel, I., March 2022. Exposure
               effects of non-ionizing radiation of radio waves on antimicrobial
               potential of medicinal plants. Journal of Radiation Research and
               Applied Sciences, Elsevier, Vol.15, Issue 1, pp.1-10. (Impact
               Factor: 1.77)
             </li>
             <li class="journal-item">
-              24. Upadhyaya, C., Upadhyaya, T., Patel, I., March 2022.
+              25. Upadhyaya, C., Upadhyaya, T., Patel, I., March 2022.
               Attributes of non-ionizing radiation of 1800 MHz frequency on
               plant health and antioxidant content of Tomato (Solanum
               Lycopersicum) plants. Journal of Radiation Research and Applied
@@ -1033,402 +1081,408 @@
               1.77)
             </li>
             <li class="journal-item">
-              25. Upadhyaya, T., Pandey, R., Patel, U., Pandya, K., Desai, A.,
+              26. Upadhyaya, T., Pandey, R., Patel, U., Pandya, K., Desai, A.,
               Patel, R., Kosta, Y.P. Left-Handed Material Inspired Multi-Layer
               Planar Antenna Design for Satellite Communication Applications.
               Progress in Electromagnetics Research M, 108, pp.201-211. (Impact
               Factor: 0.21)
             </li>
             <li class="journal-item">
-              26. Patel, U., Parekh, M., Desai, A., Upadhyaya, T., August 2021.
+              27. Patel, U., Parekh, M., Desai, A., Upadhyaya, T., August 2021.
               Wide slot tri‐band antenna for Wireless Local Area
               Network/World‐Wide Interoperability for Microwave Access
               applications. International Journal of Communication Systems,
               34(12), Wiley. (Impact Factor: 2.047)
             </li>
             <li class="journal-item">
-              27. Pandey, R., Upadhyaya, T., May 2021. Surface Mountable
+              28. Pandey, R., Upadhyaya, T., May 2021. Surface Mountable
               Multiband Dielectric Resonator Antenna for Wireless Communication
               Systems. Progress in Electromagnetics Research M, 103. (Impact
               Factor: 0.21)
             </li>
             <li class="journal-item">
-              28. Vashi, R., Upadhyaya, T., March 2021. Graphene-based wide band
+              29. Vashi, R., Upadhyaya, T., March 2021. Graphene-based wide band
               semi-flexible array antenna with parasitic patch for smart
               wireless devices. International Journal of Microwave and Wireless
               Technologies, Cambridge University Press. (Impact Factor: 0.939)
             </li>
             <li class="journal-item">
-              29. Patel, H., Upadhyaya, T., 2021. Surface Mountable Compact
+              30. Patel, H., Upadhyaya, T., 2021. Surface Mountable Compact
               Printed Dipole Antenna for GPS/WiMAX Applications. Progress in
               Electromagnetics Research Letters, 96, pp.7-15. (Impact Factor:
               0.21)
             </li>
             <li class="journal-item">
-              30. Patel, R., Desai, A., Upadhyaya, T., 2021. Low-Profile
+              31. Patel, R., Desai, A., Upadhyaya, T., 2021. Low-Profile
               Parallel Mutually Coupled Triple-Band Antenna for
               Telecommunications Applications. Wireless Personal Communications,
               Springer, pp.1-12. (Impact Factor: 1.20)
             </li>
             <li class="journal-item">
-              31. Pandya, A., Upadhyaya, T., Pandya, K., 2021. Tri-Band Defected
+              32. Pandya, A., Upadhyaya, T., Pandya, K., 2021. Tri-Band Defected
               Ground Plane Based Planar Monopole Antenna for Wi-Fi/WiMAX/WLAN
               Applications. Progress in Electromagnetics Research C, 108,
               pp.127-136. (Impact Factor: 0.29)
             </li>
             <li class="journal-item">
-              32. Pandya, A., Upadhyaya, T., Pandya, K., 2021. Design of
+              33. Pandya, A., Upadhyaya, T., Pandya, K., 2021. Design of
               Metamaterial Based Multilayer Antenna for
               Navigation/WiFi/Satellite Applications. Progress in
               Electromagnetics Research M, 99, pp.103-113. (Impact Factor: 0.21)
             </li>
             <li class="journal-item">
-              33. Patel, R., Desai, A., Upadhyaya, T., Nguyen, T.K., Kaushal,
+              34. Patel, R., Desai, A., Upadhyaya, T., Nguyen, T.K., Kaushal,
               H., Dhasarathan, V., 2021. Meandered low profile multiband antenna
               for wireless communication applications. Wireless Networks,
               Springer, 27(1), pp.1-12. (Impact Factor: 2.659)
             </li>
             <li class="journal-item">
-              34. Upadhyaya, T., Pabari, J., Sheel, V., Desai, A., Patel, R.,
+              35. Upadhyaya, T., Pabari, J., Sheel, V., Desai, A., Patel, R.,
               Jitarwal, S., 2020. Compact and high isolation microstrip diplexer
               for future radio science planetary applications. AEU-International
               Journal of Electronics and Communications, Elsevier, 127,
               p.153497. (Impact Factor: 2.924)
             </li>
             <li class="journal-item">
-              35. Desai, A., Bui, C.D., Patel, J., Upadhyaya, T., Byun, G.,
+              36. Desai, A., Bui, C.D., Patel, J., Upadhyaya, T., Byun, G.,
               Nguyen, T.K., 2020. Compact Wideband Four Element Optically
               Transparent MIMO Antenna for mmWave 5G Applications. IEEE Access,
               IEEE, 8, pp.194206-194217. (Impact Factor: 3.745)
             </li>
             <li class="journal-item">
-              36. Desai, A., Patel, R., Upadhyaya, T., Kaushal, H., Dhasarathan,
+              37. Desai, A., Patel, R., Upadhyaya, T., Kaushal, H., Dhasarathan,
               V., June 2020. Multiband Inverted E and U shaped Compact Antenna
               for Digital Broadcasting, Wireless, and Sub 6 GHz 5G applications.
               International Journal of Electronics and Communications, Elsevier.
               (Impact Factor: 2.85)
             </li>
             <li class="journal-item">
-              37. Desai, A., Upadhyaya, T., Patel, J., Patel, R., Palandoken,
+              38. Desai, A., Upadhyaya, T., Patel, J., Patel, R., Palandoken,
               M., May 2020. Flexible CPW fed transparent antenna for WLAN and
               sub‐6 GHz 5G applications. Microwave and Optical Technology
               Letters, Wiley. (Impact Factor: 0.938)
             </li>
             <li class="journal-item">
-              38. Patel, U., Upadhyaya, T., April 2020. Dual Band Planar Antenna
+              39. Patel, U., Upadhyaya, T., April 2020. Dual Band Planar Antenna
               for GSM and WiMAX Applications with Inclusion of Modified Split
               Ring Resonator Structure. Progress in Electromagnetics Research
               Letters. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              39. Vashi, R., Upadhyaya, T., January 2020. CPW fed flexible
+              40. Vashi, R., Upadhyaya, T., January 2020. CPW fed flexible
               graphene-based thin dual band antenna for Smart Wireless Devices.
               Progress in Electromagnetics Research M. (SJR: 0.23)
             </li>
             <li class="journal-item">
-              40. Patel, H., Upadhyaya, T., January 2020. Printed Multiband
+              41. Patel, H., Upadhyaya, T., January 2020. Printed Multiband
               Antenna for Smart Energy Meter/WLAN/WiMAX Applications. Progress
               in Electromagnetics Research M. (SJR: 0.23)
             </li>
             <li class="journal-item">
-              41. Desai, A., Upadhyaya, T., Palandoken, M., Patel, R., Patel, J.
+              42. Desai, A., Upadhyaya, T., Palandoken, M., Patel, R., Patel, J.
               Transparent Conductive Oxide-based multiband CPW Fed Antenna.
               Wireless Personal Communications, Springer. (Impact Factor: 0.929)
             </li>
             <li class="journal-item">
-              42. Desai, A., Upadhyaya, T., Palandoken, M., Gocen, C., March
+              43. Desai, A., Upadhyaya, T., Palandoken, M., Gocen, C., March
               2019. Dual Band Transparent Antenna for Wireless MIMO System
               Applications. Microwave and Optical Technology Letters, Wiley.
               (Impact Factor: 0.938)
             </li>
             <li class="journal-item">
-              43. Patel, R., Upadhyaya, T., Desai, A., Palandoken, M., February
+              44. Patel, R., Upadhyaya, T., Desai, A., Palandoken, M., February
               2019. Low profile multiband meander antenna for LTE/WiMAX/WLAN and
               INSAT-C Application. AEU-International Journal of Electronics &
               Communication, Elsevier. (Impact Factor: 2.115)
             </li>
             <li class="journal-item">
-              44. Desai, A., Upadhyaya, T., February 2019. Dual Band Transparent
+              45. Desai, A., Upadhyaya, T., February 2019. Dual Band Transparent
               and Nontransparent Antennas for Wireless Application.
               International Journal of Electronics Letters, Taylor and Francis.
               (SJR: 0.26)
             </li>
             <li class="journal-item">
-              45. Patel, U., Upadhyaya, T., February 2019. Design and Analysis
+              46. Patel, U., Upadhyaya, T., February 2019. Design and Analysis
               of Compact μ-Negative Material Loaded Wideband Electrically
               Compact Antenna for WLAN/WiMAX Applications. Progress in
               Electromagnetic Research M, Vol.79. (SJR: 0.19)
             </li>
             <li class="journal-item">
-              46. Desai, A., Upadhyaya, T., Patel, R., January 2019. Compact
+              47. Desai, A., Upadhyaya, T., Patel, R., January 2019. Compact
               Wideband Transparent Antenna for 5G communication systems.
               Microwave and Optical Technology Letters, Wiley. (Impact Factor:
               0.948)
             </li>
             <li class="journal-item">
-              47. Kaur, K.P., Upadhyaya, T., Palandoken, M., Gocen, C., January
+              48. Kaur, K.P., Upadhyaya, T., Palandoken, M., Gocen, C., January
               2019. Ultrathin dual-layer triple band flexible microwave
               metamaterials absorber for energy harvesting applications.
               International Journal of RF and Microwave Computer-Aided
               Engineering, Wiley, Vol.29, Issue 1. (Impact Factor: 1.306)
             </li>
             <li class="journal-item">
-              48. Kaur, K.P., Upadhyaya, T., Palandoken, M., December 2018.
+              49. Kaur, K.P., Upadhyaya, T., Palandoken, M., December 2018.
               Dual-Band Compact Metamaterial Inspired Absorber with Wide
               Incidence Angle and Polarization Insensitivity for GSM and ISM
               Band Applications. Radioengineering, Vol.27, Issue 4. (Impact
               Factor: 1.048)
             </li>
             <li class="journal-item">
-              49. Patel, R., Upadhyaya, T., Desai, A., December 2018. Capacitive
+              50. Patel, R., Upadhyaya, T., Desai, A., December 2018. Capacitive
               Couplings Compact Antenna for LTE/WiMAX/WLAN Application.
               Microwave and Optical Technology Letters, Wiley, Vol.60, Issue 12.
               (Impact Factor: 0.948)
             </li>
             <li class="journal-item">
-              50. Kantharia, M., Desai, A., Upadhyaya, T., Patel, R., Mankodi,
+              51. Kantharia, M., Desai, A., Upadhyaya, T., Patel, R., Mankodi,
               P., October 2018. High Gain Flexible CPW Fed Fractal Antenna for
               Bluetooth/WLAN/WPAN/WiMAX Applications. Progress in
               Electromagnetic Research Letters, Vol. 79. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              51. Upadhyaya, T., September 2018. Design of Wide Band Printed
+              52. Upadhyaya, T., September 2018. Design of Wide Band Printed
               Monopole Antenna for Low Rate Wireless Personal Area Networks.
               Microwave and Optical Technology Letters, Wiley. (Impact Factor:
               0.948)
             </li>
             <li class="journal-item">
-              52. Desai, A., Upadhyaya, T., September 2018. Transparent Dual
+              53. Desai, A., Upadhyaya, T., September 2018. Transparent Dual
               Band Antenna with μ-Negative Material Loading for Smart Devices.
               Microwave and Optical Technology Letters, Wiley. (Impact Factor:
               0.948)
             </li>
             <li class="journal-item">
-              53. Desai, A., Upadhyaya, T., Palandoken, M., September 2018. Dual
+              54. Desai, A., Upadhyaya, T., Palandoken, M., September 2018. Dual
               Band Slotted Transparent Resonator for Wireless Local Area Network
               Applications. Microwave and Optical Technology Letters, Wiley.
               (Impact Factor: 0.948)
             </li>
             <li class="journal-item">
-              54. Kaur, K.P., Upadhyaya, T., August 2018. Investigation of
+              55. Patel, R., Desai, A., Upadhyaya, T., September 2018.
+              Capacitive Couplings Compact Antenna for LTE/WiMAX/WLAN
+              Application. Microwave and Optical Technology Letters, Wiley.
+              (Impact Factor: 0.948)
+            </li>
+            <li class="journal-item">
+              56. Kaur, K.P., Upadhyaya, T., August 2018. Investigation of
               Polarization Independent Wide-Angle Metamaterial Inspired ISM-band
               Absorber. Indian Journal of Pure and Applied Physics, Vol.57,
               Issue 1. (Impact Factor: 0.582)
             </li>
             <li class="journal-item">
-              55. Upadhyaya, T., Desai, A., Patel, R., June 2018. Design of
+              57. Upadhyaya, T., Desai, A., Patel, R., June 2018. Design of
               Printed Monopole Antenna for Wireless Energy Meter and Smart
               Applications. Progress in Electromagnetic Research Letters,
               Vol.77. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              56. Patel, R., Upadhyaya, T., Desai, A., September 2018.
+              58. Patel, R., Upadhyaya, T., Desai, A., September 2018.
               Electrically Small Inverted L-Planar Patch Antenna for Wireless
               Applications. Microwave and Optical Technology Letters, Wiley.
               (Impact Factor: 0.731)
             </li>
             <li class="journal-item">
-              57. Patel, U., Upadhyaya, T., September 2018. Design and Analysis
+              59. Patel, U., Upadhyaya, T., September 2018. Design and Analysis
               of Periodic Split Ring Resonator Array Inspired Defected Ground
               Plane Antenna. International Journal of Microwave and Optical
               Technology. (SJR: 0.12)
             </li>
             <li class="journal-item">
-              58. Patel, U., Upadhyaya, T., September 2018. Investigation on
+              60. Patel, U., Upadhyaya, T., September 2018. Investigation on
               Radiation Characteristics of μ-Negative Material Array Loaded
               Planar Resonator. International Journal of Microwave and Optical
               Technology. (SJR: 0.12)
             </li>
             <li class="journal-item">
-              59. Kaur, K.P., Upadhyaya, T., 2018. Performance Evaluation of
+              61. Kaur, K.P., Upadhyaya, T., 2018. Performance Evaluation of
               Wide-Angle Ultrathin Microwave Metamaterial Absorber with
               Polarization Independence. Advanced Electromagnetics. (SJR: 0.15)
             </li>
             <li class="journal-item">
-              60. Patel, R., Upadhyaya, T., May 2018. Planar Dual Band
+              62. Patel, R., Upadhyaya, T., May 2018. Planar Dual Band
               Electrically Small Antenna for Wireless Applications.
               International Journal of Microwave and Optical Technology, Vol.13,
               Issue 3. (SJR: 0.12)
             </li>
             <li class="journal-item">
-              61. Patel, R., Desai, A., Upadhyaya, T., May 2018. An Electrically
+              63. Patel, R., Desai, A., Upadhyaya, T., May 2018. An Electrically
               Small Antenna Using Defected Ground Structure for RFID, GPS and
               IEEE 802.11 a/B/G/S Applications. Progress in Electromagnetic
               Research Letters, Vol.75. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              62. Desai, A., Upadhyaya, T., Patel, R., Bhatt, S., Mankodi, P.,
+              64. Desai, A., Upadhyaya, T., Patel, R., Bhatt, S., Mankodi, P.,
               April 2018. Wideband High Gain Fractal Antenna for Wireless
               Applications. Progress in Electromagnetic Research Letters,
               Vol.74. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              63. Patel, R., Upadhyaya, T., March 2018. An Electrically Small
+              65. Patel, R., Upadhyaya, T., March 2018. An Electrically Small
               Antenna for Near-Field Biomedical Applications. Microwave and
               Optical Technology Letters, Vol.60, Issue 3. (Impact Factor:
               0.731)
             </li>
             <li class="journal-item">
-              64. Sipani, J.P., Patel, R.H., Upadhyaya, T., Desai, A., March
+              66. Sipani, J.P., Patel, R.H., Upadhyaya, T., Desai, A., March
               2018. Wireless Sensor Network for Monitoring & Control of
               Environmental Factors using Arduino. International Journal of
               Interactive Mobile Technologies, Vol.12, No.2. (SJR: 0.14)
             </li>
             <li class="journal-item">
-              65. Kaur, K.P., Upadhyaya, T., February 2018. Wide-Angle and
+              67. Kaur, K.P., Upadhyaya, T., February 2018. Wide-Angle and
               Polarization-Independent Tri-Band Dual-Layer Microwave
               Metamaterial Absorber. IET Microwaves, Antennas and Propagation.
               (Impact Factor: 1.187)
             </li>
             <li class="journal-item">
-              66. Kaur, K.P., Upadhyaya, T., September 2017. Dual-Band Perfect
+              68. Kaur, K.P., Upadhyaya, T., September 2017. Dual-Band Perfect
               Metamaterial Absorber with Polarization Independence and Wide
               Incidence Angle. Indian Journal of Radio & Space Physics. (SJR:
               0.3)
             </li>
             <li class="journal-item">
-              67. Patel, R., Upadhyaya, T., September 2017. Compact Planar Dual
+              69. Patel, R., Upadhyaya, T., September 2017. Compact Planar Dual
               Band Antenna for WLAN Application. Progress in Electromagnetic
               Research Letters, Vol.70. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              68. Kaur, K.P., Upadhyaya, T., Palandoken, M., August 2017.
+              70. Kaur, K.P., Upadhyaya, T., Palandoken, M., August 2017.
               Dual-Band Polarization-Insensitive Metamaterial Inspired Microwave
               Absorber for LTE-Band Applications. Progress in Electromagnetic
               Research C, Vol.77. (SJR: 0.23)
             </li>
             <li class="journal-item">
-              69. Thaker, M., Upadhyaya, T., June 2017. A Multi-Metric
+              71. Thaker, M., Upadhyaya, T., June 2017. A Multi-Metric
               Priority-Based Energy Conserving Routing Protocol for Mobile Ad
               Hoc Network. Far East Journal of Electronics and Communications,
               Vol.17. (SJR: 0.21)
             </li>
             <li class="journal-item">
-              70. Saheba, S., Upadhyaya, T., Sharma, R., September 2016. Lunar
+              72. Saheba, S., Upadhyaya, T., Sharma, R., September 2016. Lunar
               Surface Crater Topology Generation and Velocity Estimation using
               Adaptive Edge Detection Algorithm. IET Image Processing, Vol.10,
               Issue 9. (Impact Factor: 0.86)
             </li>
             <li class="journal-item">
-              71. Patel, R., Desai, A., Upadhyaya, T., May 2015. A Discussion on
+              73. Patel, R., Desai, A., Upadhyaya, T., May 2015. A Discussion on
               Electrically Small Antenna Property. Microwave and Optical
               Technology Letters, Vol.57, Issue 10. Wiley Publications. (Impact
               Factor: 0.545)
             </li>
             <li class="journal-item">
-              72. Upadhyaya, T., Kosta, S.P., Jyoti, R., Palandoken, M., October
+              74. Upadhyaya, T., Kosta, S.P., Jyoti, R., Palandoken, M., October
               2014. Novel Stacked μ-Negative Material Loaded Antenna for
               Satellite Applications. International Journal of Microwave and
               Wireless Technologies, Cambridge University Press, Vol.8, Issue 2.
               (Impact Factor: 0.348)
             </li>
             <li class="journal-item">
-              73. Upadhyaya, T., Kosta, S.P., Jyoti, R., Palandoken, M.,
+              75. Upadhyaya, T., Kosta, S.P., Jyoti, R., Palandoken, M.,
               September 2014. Negative Refractive Index Material-Inspired
               90-Degree Electrically Tilted Ultra Wideband Resonator. Optical
               Engineering, Vol.53, Issue 10. SPIE Press. (Impact Factor: 0.954)
             </li>
             <li class="journal-item">
-              74. Kaur, K.P., Upadhyaya, T., April 2018. A Compact Quad-Band
+              76. Kaur, K.P., Upadhyaya, T., April 2018. A Compact Quad-Band
               Metamaterial Absorber with Wide Incidence Angle for EMI/EMC
               Applications. Asian Journal for Convergence in Technology (AJCT),
               Vol.4, Issue 1.
             </li>
             <li class="journal-item">
-              75. Patel, R., Desai, A., Upadhyaya, T., July 2017. L-Strip Small
+              77. Patel, R., Desai, A., Upadhyaya, T., July 2017. L-Strip Small
               Antenna Q Quality Factor for WiMAX Applications, Vol.5, Issue 4.
             </li>
             <li class="journal-item">
-              76. Mishra, P., Patel, R., Upadhyaya, T., Desai, A., May 2017.
+              78. Mishra, P., Patel, R., Upadhyaya, T., Desai, A., May 2017.
               Development of Robotic Arm Using Arduino Uno. International
               Journal on Recent Researches in Science, Engineering and
               Technology, Vol.5, Issue 5.
             </li>
             <li class="journal-item">
-              77. Upadhyaya, T., June 2017. Dual Band Microstrip Patch Radiator.
+              79. Upadhyaya, T., June 2017. Dual Band Microstrip Patch Radiator.
               International Journal for Innovative Research in Multidisciplinary
               Field, Vol.3, Issue 6.
             </li>
             <li class="journal-item">
-              78. Upadhyaya, T., June 2017. Carbohydrate Content Modifications
+              80. Upadhyaya, T., June 2017. Carbohydrate Content Modifications
               in Plant Due to Electromagnetic Wave Exposure. International
               Journal for Innovative Research in Multidisciplinary Field, Vol.3,
               Issue 6.
             </li>
             <li class="journal-item">
-              79. Patel, R., Desai, A., Upadhyaya, T., Patel, S., 2015. Design
+              81. Patel, R., Desai, A., Upadhyaya, T., Patel, S., 2015. Design
               of S-Shape GPS Application Electrically Small Antenna. World
               Academy of Science, Engineering and Technology, International
               Journal of Electrical, Computer, Energetic, Electronic and
               Communication Engineering, Vol.9, Issue 4.
             </li>
             <li class="journal-item">
-              80. Upadhyaya, T., November 2014. Patch Antennas Using
+              82. Upadhyaya, T., November 2014. Patch Antennas Using
               Metamaterials. International Journal of Science and Technology.
             </li>
             <li class="journal-item">
-              81. Upadhyaya, T., September 2014. Analysis of Negative Refraction
+              83. Upadhyaya, T., September 2014. Analysis of Negative Refraction
               for Range of Negative Refractive Index Structure. International
               Journal of Science and Technology.
             </li>
             <li class="journal-item">
-              82. Modi, J., Upadhyaya, T., Patel, V., June 2014. Review and
+              84. Modi, J., Upadhyaya, T., Patel, V., June 2014. Review and
               Comparison of Fractal Antennas. International Journal of
               Scientific Research.
             </li>
             <li class="journal-item">
-              83. Acharya, C., Upadhyaya, T., Dwivedi, V.V., December 2013.
+              85. Acharya, C., Upadhyaya, T., Dwivedi, V.V., December 2013.
               Numerical Analysis and Microwave Application Development Using
               Novel Negative Refractive Index Structures. International Journal
               of Science and Technology.
             </li>
             <li class="journal-item">
-              84. Chaudhary, S.V., Upadhyaya, T., December 2013. Design of
+              86. Chaudhary, S.V., Upadhyaya, T., December 2013. Design of
               Antenna Arrays. International Journal of Science and Technology.
             </li>
             <li class="journal-item">
-              85. Kamdar, N., Upadhyaya, T., Dwivedi, V.V., December 2013.
+              87. Kamdar, N., Upadhyaya, T., Dwivedi, V.V., December 2013.
               Design, Modeling and Analysis of Negative Refractive Index Passive
               Microwave Devices. International Journal of Science and
               Technology.
             </li>
             <li class="journal-item">
-              86. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., June 2013.
+              88. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., June 2013.
               Research on Morphological Modifications in Characteristics of
               Medicinal Plant Tulsi (Ocimum sanctum L.) upon Exposure to
               Electromagnetic Waves.
             </li>
             <li class="journal-item">
-              87. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., December 2012.
+              89. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., December 2012.
               Radiation Effect of Electromagnetic Waves on Medicinal Plant Tulsi
               (Ocimum Sanctum L.). International Journal of Scientific
               Computing.
             </li>
             <li class="journal-item">
-              88. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., 2012. Effects of
+              90. Upadhyaya, C., Dwivedi, V.V., Upadhyaya, T., 2012. Effects of
               Electromagnetic Waves on a Medicinal Plant. International Journal
               of Wireless Communication, Vol.4, Issue 13.
             </li>
             <li class="journal-item">
-              89. Kosta, S.P., Bhatele, M., Chaudhary, J.P., Upadhyaya, T., et
+              91. Kosta, S.P., Bhatele, M., Chaudhary, J.P., Upadhyaya, T., et
               al., 2012. Human Blood-Based Electronic Transistor. International
               Journal of Medical Engineering and Informatics (SJR: 0.12),
               Inderscience Publishers, Vol.4, Issue 4.
             </li>
             <li class="journal-item">
-              90. Upadhyaya, T., Dwivedi, V.V., Kosta, S.P., Patel, Z., January
+              92. Upadhyaya, T., Dwivedi, V.V., Kosta, S.P., Patel, Z., January
               2012. The Future of Satellite Communication Antennas: Negative
               Refractive Index Metamaterials – A Review. International Journal
               of Emerging Technology and Advanced Engineering.
             </li>
             <li class="journal-item">
-              91. Upadhyaya, C., Shah, P., Dwivedi, V.V., Upadhyaya, T., 2011.
+              93. Upadhyaya, C., Shah, P., Dwivedi, V.V., Upadhyaya, T., 2011.
               Electromagnetic Waves: Friend or Enemy – A Study on
               Electromagnetic Effects on Plants. International Journal Inventi
               Rapid: Tech Research & Reviews, Vol.2011, Issue 4.
             </li>
             <li class="journal-item">
-              92. Cowley, W.G., Upadhyaya, T.K., October 2010. Separation of
+              94. Cowley, W.G., Upadhyaya, T.K., October 2010. Separation of
               Overlapping Speech by Adaptive Beamforming. International Journal
               of Science and Technology.
             </li>
@@ -1845,25 +1899,28 @@
             Application (pp. 213-222). Cham: Springer International Publishing.
           </li>
           <li class="journal-item">
-            8. Dual-Band Graphene-Based Planar Antenna for WLAN Communication
-            Applications. Springer Nature Publisher (in production).
+            8. Vashi, R., Upadhyaya, T., Desai, A. and Patel, R., 2019, May.
+            Dual-Band Graphene-Based Planar Antenna for WLAN Communication
+            Applications. In International Conference on Computer Networks and
+            Inventive Communication Technologies (pp. 827-833). Cham: Springer
+            International Publishing.
           </li>
-          <li class="journal-item">
+          <!-- <li class="journal-item">
             9. Transparent Dielectric Resonator Antenna for Smart Wireless
             Applications. In Planar Antennas, CRC Press, Taylor and Francis,
             2021.
-          </li>
+          </li> -->
           <li class="journal-item">
-            10. Performance Evaluation of Transparent and Non-Transparent
+            9. Performance Evaluation of Transparent and Non-Transparent
             Flexible Antennas. Optical and Wireless Technology, Springer LNEE
             Series, Vol. 546, 2018.
           </li>
           <li class="journal-item">
-            11. Speaker Separation Using Acoustic Beamforming. Lambert
+            10. Speaker Separation Using Acoustic Beamforming. Lambert
             Publishers, May 2015. ISBN: 978-3-659-71475-7.
           </li>
           <li class="journal-item">
-            12. Oscad Manual of Electronic Circuit Analysis and Design. TextBook
+            11. Oscad Manual of Electronic Circuit Analysis and Design. TextBook
             Companion Project, Indian Institute of Technology - Bombay,
             sponsored by the Ministry of Human Resource and Development (MHRD),
             Government of India, 2014. Available online at
